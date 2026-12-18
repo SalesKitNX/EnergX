@@ -1731,7 +1731,7 @@ function openShow() {
   const sl = [cover, money,
     `<div class="sl"><span class="bgp" style="${bg(m.band)}"></span><div class="big vio num x1" style="font-size:clamp(72px,calc(24 * var(--vw)),170px)">${m.bandTxt[0]}</div><div class="t x2">${m.bandTxt[1]}</div></div>`,
     ...a.map((x, i) => `<div class="sl"><span class="bgp" style="${bg(more[(i + 1) % more.length])}"></span><div class="big num x1" style="font-size:clamp(72px,calc(24 * var(--vw)),160px)">${x.big}</div><div class="t x2">${x.txt}</div></div>`),
-    `<div class="sl end"><img class="lg x1" src="${M.logo}" alt="Novatex"><div class="hd x2">Metri veri.<br><span>Balle legate.</span></div>${PR.name ? `<div class="t x3">Chiedi a <b>${esc(PR.name)}</b></div>` : ''}</div>`].filter(Boolean);
+    `<div class="sl end"><img class="lg x1" src="${M.logo}" alt="Novatex"><div class="hd x2">Metri reali.<br><span>Balloni legati.</span></div>${PR.name ? `<div class="t x3">Chiedi a <b>${esc(PR.name)}</b></div>` : ''}</div>`].filter(Boolean);
   slidesEl.innerHTML = sl.join('');
   $('#prog').innerHTML = sl.map(() => '<i></i>').join('');
   $('#show').classList.add('on'); slidesEl.scrollLeft = 0; curS = -1; activate(0);
